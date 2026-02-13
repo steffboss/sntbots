@@ -40,7 +40,7 @@ export default function Home() {
             <div className="watermark">STEFF<br/>SECURITY</div>
 
             <div className="hero-center">
-              <div className="pill-note">● v10.x Şimdi Yayında</div>
+              <div className="pill-note">● v1.0.x Şimdi Yayında</div>
               <h1 className="hero-title">STEFF<br/><span className="accent">SECURITY</span></h1>
               <p className="hero-sub">
                 Profesyonel Discord güvenlik altyapısı: Guard, Ticket, Moderasyon ve Canlı Web Panel.
